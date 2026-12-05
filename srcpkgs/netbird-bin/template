@@ -9,7 +9,7 @@ maintainer="Marty Oehme <contact@martyoeh.me>"
 license="BSD-3-Clause"
 homepage="https://github.com/netbirdio/netbird"
 distfiles="${homepage}/releases/download/v${version}/netbird_${version}_linux_amd64.tar.gz"
-checksum=2d570cd4edba9231bb2d71133d6d8128c19073d189ec319631ca43429b9e614e
+checksum=f15fa32026307d58e41f8a7905d5f5448f902b3cb9af912f807fcc90aba18ded
 
 do_install() {
 	vbin netbird
